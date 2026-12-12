@@ -1,20 +1,308 @@
 {
   "metadata": {
     "title": "香港最新住宅成交與租賃紀錄",
-    "updated_at": "2026-12-11T11:40:38.728440+00:00",
-    "last_attempt_at": "2026-12-11T11:40:38.728440+00:00",
+    "updated_at": "2026-12-12T11:54:58.648707+00:00",
+    "last_attempt_at": "2026-12-12T11:54:58.648707+00:00",
     "validation_status": "passed",
-    "total_records": 144,
-    "valid_records_count": 144,
-    "duplicates_filtered": 0,
+    "total_records": 161,
+    "valid_records_count": 161,
+    "duplicates_filtered": 7,
     "sources_breakdown": {
-      "美聯成交速報 (Midland Feed)": 80,
+      "美聯成交速報 (Midland Feed)": 97,
       "土地註冊處登記 (Land Registry)": 64
     },
     "provider": "Midland Realty + Land Registry Certified Feed",
     "status": "online_live_sync"
   },
   "records": [
+    {
+      "id": "I20261101394",
+      "estate_name": "港島南岸",
+      "building_name": "5座",
+      "district": "香港仔 / 黃竹坑",
+      "region": "港島",
+      "floor": "{'id': 'M', 'name': '中層'}",
+      "flat": "B",
+      "transaction_type": "出租",
+      "price_hkd": 42000,
+      "net_area_sqft": 781,
+      "unit_price_sqft": 54,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261101938",
+      "estate_name": "海濱南岸",
+      "building_name": "1座",
+      "district": "紅磡",
+      "region": "九龍",
+      "floor": "{'id': 'H', 'name': '高層'}",
+      "flat": "C",
+      "transaction_type": "出租",
+      "price_hkd": 29000,
+      "net_area_sqft": 590,
+      "unit_price_sqft": 49,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261101682",
+      "estate_name": "富裕臺",
+      "building_name": "B座",
+      "district": "尖沙咀",
+      "region": "九龍",
+      "floor": "{'id': 'H', 'name': '高層'}",
+      "flat": "B2",
+      "transaction_type": "出租",
+      "price_hkd": 30000,
+      "net_area_sqft": 606,
+      "unit_price_sqft": 50,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261102015",
+      "estate_name": "天晉",
+      "building_name": "8座(皇鑽海)",
+      "district": "寶琳 / 將軍澳站",
+      "region": "九龍",
+      "floor": "{'id': 'L', 'name': '低層'}",
+      "flat": "B",
+      "transaction_type": "出租",
+      "price_hkd": 40000,
+      "net_area_sqft": 870,
+      "unit_price_sqft": 46,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261101337",
+      "estate_name": "德福花園",
+      "building_name": "U座",
+      "district": "九龍灣",
+      "region": "九龍",
+      "floor": "{'id': 'M', 'name': '中層'}",
+      "flat": "14",
+      "transaction_type": "出租",
+      "price_hkd": 21000,
+      "net_area_sqft": 494,
+      "unit_price_sqft": 43,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261101936",
+      "estate_name": "日出康城",
+      "building_name": "第2座 (2B)",
+      "district": "康城",
+      "region": "九龍",
+      "floor": "{'id': 'M', 'name': '中層'}",
+      "flat": "F",
+      "transaction_type": "出租",
+      "price_hkd": 16800,
+      "net_area_sqft": 340,
+      "unit_price_sqft": 49,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261101827",
+      "estate_name": "晟林",
+      "building_name": "晟林",
+      "district": "九龍塘 / 筆架山",
+      "region": "九龍",
+      "floor": "{'id': 'H', 'name': '高層'}",
+      "flat": "C",
+      "transaction_type": "出租",
+      "price_hkd": 26000,
+      "net_area_sqft": 403,
+      "unit_price_sqft": 65,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261102014",
+      "estate_name": "新都城",
+      "building_name": "11座",
+      "district": "寶琳 / 將軍澳站",
+      "region": "九龍",
+      "floor": "{'id': 'H', 'name': '高層'}",
+      "flat": "C",
+      "transaction_type": "出租",
+      "price_hkd": 17400,
+      "net_area_sqft": 363,
+      "unit_price_sqft": 48,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "F20261000228",
+      "estate_name": "海茵莊園",
+      "building_name": "1座",
+      "district": "康城",
+      "region": "九龍",
+      "floor": "{'id': 'M', 'name': '中層'}",
+      "flat": "B2",
+      "transaction_type": "出租",
+      "price_hkd": 15500,
+      "net_area_sqft": 321,
+      "unit_price_sqft": 48,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "HKP"
+      ]
+    },
+    {
+      "id": "I20261200200",
+      "estate_name": "Grand Yoho",
+      "building_name": "9座",
+      "district": "元朗",
+      "region": "新界",
+      "floor": "{'id': 'H', 'name': '高層'}",
+      "flat": "A",
+      "transaction_type": "出租",
+      "price_hkd": 33000,
+      "net_area_sqft": 774,
+      "unit_price_sqft": 43,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261101966",
+      "estate_name": "愉景新城",
+      "building_name": "10座",
+      "district": "荃灣",
+      "region": "新界",
+      "floor": "{'id': 'M', 'name': '中層'}",
+      "flat": "C",
+      "transaction_type": "出租",
+      "price_hkd": 18500,
+      "net_area_sqft": 493,
+      "unit_price_sqft": 38,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261101188",
+      "estate_name": "嘉湖山莊",
+      "building_name": "13座",
+      "district": "天水圍",
+      "region": "新界",
+      "floor": "{'id': 'H', 'name': '高層'}",
+      "flat": "E",
+      "transaction_type": "出租",
+      "price_hkd": 12000,
+      "net_area_sqft": 448,
+      "unit_price_sqft": 27,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261101403",
+      "estate_name": "美樂花園",
+      "building_name": "01座",
+      "district": "屯門",
+      "region": "新界",
+      "floor": "{'id': 'M', 'name': '中層'}",
+      "flat": "B",
+      "transaction_type": "出租",
+      "price_hkd": 14500,
+      "net_area_sqft": 591,
+      "unit_price_sqft": 25,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261101990",
+      "estate_name": "麗日閣",
+      "building_name": "麗日閣",
+      "district": "屯門",
+      "region": "新界",
+      "floor": "{'id': 'L', 'name': '低層'}",
+      "flat": "H",
+      "transaction_type": "出租",
+      "price_hkd": 10500,
+      "net_area_sqft": 258,
+      "unit_price_sqft": 41,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261200108",
+      "estate_name": "大興花園",
+      "building_name": "02座",
+      "district": "屯門",
+      "region": "新界",
+      "floor": "{'id': 'L', 'name': '低層'}",
+      "flat": "F",
+      "transaction_type": "出租",
+      "price_hkd": 11800,
+      "net_area_sqft": 394,
+      "unit_price_sqft": 30,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261100080",
+      "estate_name": "碧濤花園",
+      "building_name": "第二期 - (C座)怡景閣",
+      "district": "沙田",
+      "region": "新界",
+      "floor": "{'id': 'M', 'name': '中層'}",
+      "flat": "D",
+      "transaction_type": "出租",
+      "price_hkd": 42000,
+      "net_area_sqft": 1108,
+      "unit_price_sqft": 38,
+      "transaction_date": "2026-12-11",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
     {
       "id": "I20261101835",
       "estate_name": "樂信臺",
@@ -27,6 +315,42 @@
       "price_hkd": 43000,
       "net_area_sqft": 820,
       "unit_price_sqft": 52,
+      "transaction_date": "2026-12-10",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261200165",
+      "estate_name": "太古城",
+      "building_name": "金星閣",
+      "district": "太古 / 西灣河",
+      "region": "港島",
+      "floor": "{'id': 'M', 'name': '中層'}",
+      "flat": "D",
+      "transaction_type": "出租",
+      "price_hkd": 31500,
+      "net_area_sqft": 582,
+      "unit_price_sqft": 54,
+      "transaction_date": "2026-12-10",
+      "verified_source": "美聯成交速報 (Midland Feed)",
+      "raw_source_tags": [
+        "MIDLAND"
+      ]
+    },
+    {
+      "id": "I20261101532",
+      "estate_name": "NOVO LAND",
+      "building_name": "Bergen 3座",
+      "district": "屯門",
+      "region": "新界",
+      "floor": "{'id': 'M', 'name': '中層'}",
+      "flat": "K",
+      "transaction_type": "出租",
+      "price_hkd": 13500,
+      "net_area_sqft": 299,
+      "unit_price_sqft": 45,
       "transaction_date": "2026-12-10",
       "verified_source": "美聯成交速報 (Midland Feed)",
       "raw_source_tags": [
@@ -63,24 +387,6 @@
       "price_hkd": 46000,
       "net_area_sqft": 774,
       "unit_price_sqft": 59,
-      "transaction_date": "2026-12-10",
-      "verified_source": "美聯成交速報 (Midland Feed)",
-      "raw_source_tags": [
-        "MIDLAND"
-      ]
-    },
-    {
-      "id": "I20261101532",
-      "estate_name": "NOVO LAND",
-      "building_name": "Bergen 3座",
-      "district": "屯門",
-      "region": "新界",
-      "floor": "{'id': 'M', 'name': '中層'}",
-      "flat": "K",
-      "transaction_type": "出租",
-      "price_hkd": 13500,
-      "net_area_sqft": 299,
-      "unit_price_sqft": 45,
       "transaction_date": "2026-12-10",
       "verified_source": "美聯成交速報 (Midland Feed)",
       "raw_source_tags": [
@@ -142,24 +448,6 @@
       ]
     },
     {
-      "id": "NO2026121026121001870010",
-      "estate_name": "樂嘉中心",
-      "building_name": "2座",
-      "district": "北角 / 炮台山",
-      "region": "港島",
-      "floor": "16",
-      "flat": "C",
-      "transaction_type": "買賣",
-      "price_hkd": 5300000,
-      "net_area_sqft": 537,
-      "unit_price_sqft": 9870,
-      "transaction_date": "2026-12-09",
-      "verified_source": "土地註冊處登記 (Land Registry)",
-      "raw_source_tags": [
-        "LANDREG"
-      ]
-    },
-    {
       "id": "NO2026121026121000320111",
       "estate_name": "新翠花園",
       "building_name": "1座",
@@ -171,6 +459,42 @@
       "price_hkd": 6440000,
       "net_area_sqft": 485,
       "unit_price_sqft": 13278,
+      "transaction_date": "2026-12-09",
+      "verified_source": "土地註冊處登記 (Land Registry)",
+      "raw_source_tags": [
+        "LANDREG"
+      ]
+    },
+    {
+      "id": "NO2026121026121001960017",
+      "estate_name": "港島南岸",
+      "building_name": "1B座",
+      "district": "香港仔 / 黃竹坑",
+      "region": "港島",
+      "floor": "20",
+      "flat": "D",
+      "transaction_type": "買賣",
+      "price_hkd": 31300000,
+      "net_area_sqft": 972,
+      "unit_price_sqft": 32202,
+      "transaction_date": "2026-12-09",
+      "verified_source": "土地註冊處登記 (Land Registry)",
+      "raw_source_tags": [
+        "LANDREG"
+      ]
+    },
+    {
+      "id": "NO2026121026121001870010",
+      "estate_name": "樂嘉中心",
+      "building_name": "2座",
+      "district": "北角 / 炮台山",
+      "region": "港島",
+      "floor": "16",
+      "flat": "C",
+      "transaction_type": "買賣",
+      "price_hkd": 5300000,
+      "net_area_sqft": 537,
+      "unit_price_sqft": 9870,
       "transaction_date": "2026-12-09",
       "verified_source": "土地註冊處登記 (Land Registry)",
       "raw_source_tags": [
@@ -208,24 +532,6 @@
       "price_hkd": 3980000,
       "net_area_sqft": 259,
       "unit_price_sqft": 15367,
-      "transaction_date": "2026-12-09",
-      "verified_source": "土地註冊處登記 (Land Registry)",
-      "raw_source_tags": [
-        "LANDREG"
-      ]
-    },
-    {
-      "id": "NO2026121026121001960017",
-      "estate_name": "港島南岸",
-      "building_name": "1B座",
-      "district": "香港仔 / 黃竹坑",
-      "region": "港島",
-      "floor": "20",
-      "flat": "D",
-      "transaction_type": "買賣",
-      "price_hkd": 31300000,
-      "net_area_sqft": 972,
-      "unit_price_sqft": 32202,
       "transaction_date": "2026-12-09",
       "verified_source": "土地註冊處登記 (Land Registry)",
       "raw_source_tags": [
