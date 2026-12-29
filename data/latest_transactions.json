@@ -2,7 +2,7 @@
   "metadata": {
     "title": "香港最新住宅成交與租賃紀錄",
     "updated_at": "2026-12-26T02:30:15.452914+00:00",
-    "last_attempt_at": "2026-12-28T02:16:29.657118+00:00",
+    "last_attempt_at": "2026-12-29T04:18:49.961483+00:00",
     "validation_status": "passed",
     "total_records": 209,
     "valid_records_count": 209,
@@ -13,7 +13,7 @@
     },
     "provider": "Midland Realty + Land Registry Certified Feed",
     "status": "fallback_preserved",
-    "last_health_check": "2026-12-28T02:16:29.657118+00:00",
+    "last_health_check": "2026-12-29T04:18:49.961483+00:00",
     "runner_note": "Scrape attempt failed (HTTPError); preserved 209 valid records."
   },
   "records": [
